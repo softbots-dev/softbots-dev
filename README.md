@@ -1,6 +1,6 @@
-![XIRON — Technology Entrepreneur & Software Architect](./xiron.png)
+![XIRON — Software Engineer](./xiron.png)
 
-I build software products and design the systems behind them. My work spans product strategy, software architecture and hands-on development.
+I build software products and design the systems behind them.
 
 ## How I work
 
