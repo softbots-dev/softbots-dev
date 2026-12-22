@@ -11,17 +11,32 @@ I'm a **Software Engineer** working on web and desktop applications. I like buil
 
 ## Tech Stack
 
-**Languages**  
-`TypeScript` `JavaScript` `Python`
+**Languages & Runtime**
 
-**Frontend & Desktop**  
-`React` `Electron` `HTML5` `CSS`
+<p>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="38" height="38">&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="38" height="38">&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/python/python-original.svg" alt="Python" title="Python" width="38" height="38">&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" width="38" height="38">
+</p>
 
-**Backend & Communication**  
-`Node.js` `HTTP` `WebSockets`
+**Frontend & Desktop**
 
-**Development Tools**  
-`Git` `GitHub` `GitHub Actions` `Vite` `npm`
+<p>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/react/react-original.svg" alt="React" title="React" width="38" height="38">&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/electron/electron-original.svg" alt="Electron" title="Electron" width="38" height="38">&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/html5/html5-original.svg" alt="HTML5" title="HTML5" width="38" height="38">&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/css3/css3-original.svg" alt="CSS3" title="CSS3" width="38" height="38">
+</p>
+
+**Build & Delivery**
+
+<p>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/git/git-original.svg" alt="Git" title="Git" width="38" height="38">&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" title="GitHub Actions" width="38" height="38">&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/vitejs/vitejs-original.svg" alt="Vite" title="Vite" width="38" height="38">&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/npm/npm-original.svg" alt="npm" title="npm" width="38" height="38">
+</p>
 
 ## Current Focus
 
